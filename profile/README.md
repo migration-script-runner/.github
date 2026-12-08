@@ -22,7 +22,14 @@ particular ORM.
   migration API, CLI, and workflow.
 - **[MSR Firebase](https://github.com/migration-script-runner/msr-firebase)** —
   adapter for Firebase Realtime Database.
-- **MSR PostgreSQL** — adapter in development.
+- **[MSR PostgreSQL](https://github.com/migration-script-runner/msr-postgres)** —
+  PostgreSQL adapter in development.
+- **[MSR MySQL](https://github.com/migration-script-runner/msr-mysql)** —
+  MySQL adapter in development; MariaDB compatibility will be assessed.
+- **[MSR MongoDB](https://github.com/migration-script-runner/msr-mongodb)** —
+  MongoDB adapter in development.
+- **[MSR Firestore](https://github.com/migration-script-runner/msr-firestore)** —
+  Cloud Firestore adapter in development.
 
 ## Get started
 
